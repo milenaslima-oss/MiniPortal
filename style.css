@@ -1,0 +1,153 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f1f5f9;
+  color: #1e293b;
+  line-height: 1.6;
+}
+
+header {
+  background-color: #0f172a;
+  color: #f8fafc;
+  padding: 28px 20px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 36px;
+  color: #818cf8;
+  margin-bottom: 8px;
+}
+
+nav ul {
+  list-style: none;
+  margin-top: 16px;
+}
+
+nav li {
+  display: inline-block;
+  margin: 0 14px;
+}
+
+nav a {
+  color: #e2e8f0;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+nav a:hover {
+  color: #818cf8;
+}
+
+main,
+aside {
+  max-width: 900px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+section,
+aside {
+  background-color: #ffffff;
+  padding: 24px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+h2 {
+  font-size: 24px;
+  color: #312e81;
+  margin-bottom: 12px;
+}
+
+h3 {
+  font-size: 20px;
+  color: #4338ca;
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+section ul {
+  margin: 12px 0 20px 24px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+
+th,
+td {
+  border: 1px solid #cbd5e1;
+  padding: 10px;
+  text-align: left;
+}
+
+thead {
+  background-color: #312e81;
+  color: #ffffff;
+}
+
+tfoot {
+  background-color: #e0e7ff;
+  font-weight: bold;
+}
+
+.campo {
+  margin-bottom: 14px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #94a3b8;
+  border-radius: 4px;
+  font-size: 15px;
+}
+
+button {
+  background-color: #4f46e5;
+  color: #ffffff;
+  border: none;
+  padding: 12px 24px;
+  font-size: 16px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #4338ca;
+}
+
+aside {
+  background-color: #eef2ff;
+  border-left: 4px solid #4f46e5;
+}
+
+footer {
+  background-color: #0f172a;
+  color: #cbd5e1;
+  text-align: center;
+  padding: 16px;
+  margin-top: 24px;
+  font-size: 14px;
+}
